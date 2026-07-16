@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>वर्गणी समाप्तीची चेतावणी</title>
+  <style>
+    body { font-family: Arial, sans-serif; background-color: #f4f6f9; margin: 0; padding: 0; color: #333; }
+    .container { max-width: 600px; margin: 40px auto; background-color: #ffffff; padding: 30px; border-radius: 8px; border: 1px solid #e1e4e8; box-shadow: 0 4px 12px rgba(0,0,0,0.05); }
+    .header { text-align: center; border-bottom: 2px solid #e74c3c; padding-bottom: 20px; margin-bottom: 30px; }
+    .header h2 { margin: 0; color: #e74c3c; font-size: 24px; }
+    .content { line-height: 1.6; font-size: 16px; }
+    .footer { margin-top: 40px; text-align: center; font-size: 12px; color: #777; border-top: 1px solid #eaeaea; padding-top: 20px; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h2>सबस्क्रिप्शन स्टेटस अलर्ट</h2>
+    </div>
+    <div class="content">
+      <p>नमस्कार {{UserName}},</p>
+      <p>आपल्याला कळविण्यात येते की <strong>{{LabName}}</strong> चे सबस्क्रिप्शन {{ExpiryDate}} रोजी समाप्त होणार आहे किंवा समाप्त झाले आहे.</p>
+      <p>रुग्णांचे रेकॉर्ड, रिपोर्ट आणि इतर सेवा सुरळीत ठेवण्यासाठी कृपया लवकरात लवकर सबस्क्रिप्शनचे नूतनीकरण करा.</p>
+    </div>
+    <div class="footer">
+      <p>&copy; {{CurrentYear}} {{LabName}}. सर्व हक्क राखीव.</p>
+    </div>
+  </div>
+</body>
+</html>

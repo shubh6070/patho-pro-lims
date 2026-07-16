@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>सदस्यता समाप्ति चेतावनी</title>
+  <style>
+    body { font-family: Arial, sans-serif; background-color: #f4f6f9; margin: 0; padding: 0; color: #333; }
+    .container { max-width: 600px; margin: 40px auto; background-color: #ffffff; padding: 30px; border-radius: 8px; border: 1px solid #e1e4e8; box-shadow: 0 4px 12px rgba(0,0,0,0.05); }
+    .header { text-align: center; border-bottom: 2px solid #e74c3c; padding-bottom: 20px; margin-bottom: 30px; }
+    .header h2 { margin: 0; color: #e74c3c; font-size: 24px; }
+    .content { line-height: 1.6; font-size: 16px; }
+    .footer { margin-top: 40px; text-align: center; font-size: 12px; color: #777; border-top: 1px solid #eaeaea; padding-top: 20px; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h2>सब्सक्रिप्शन स्टेटस चेतावनी</h2>
+    </div>
+    <div class="content">
+      <p>नमस्ते {{UserName}},</p>
+      <p>आपको सूचित किया जाता है कि <strong>{{LabName}}</strong> की सदस्यता (Subscription) {{ExpiryDate}} को समाप्त होने वाली है या समाप्त हो चुकी है।</p>
+      <p>रोगी रिकॉर्ड, बिलिंग सेवाओं और टेस्ट रिपोर्टिंग तक निरंतर पहुंच सुनिश्चित करने के लिए, कृपया जल्द से जल्द अपनी सदस्यता का नवीनीकरण करें।</p>
+    </div>
+    <div class="footer">
+      <p>&copy; {{CurrentYear}} {{LabName}}. सर्वाधिकार सुरक्षित।</p>
+    </div>
+  </div>
+</body>
+</html>

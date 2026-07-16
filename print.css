@@ -1,0 +1,172 @@
+/* Print Stylesheet for PathoPro LIMS */
+
+@media print {
+  /* Reset overall body styles */
+  html, body {
+    background: #ffffff !important;
+    color: #000000 !important;
+    font-family: 'Inter', Arial, sans-serif !important;
+    font-size: 12pt !important;
+    width: 210mm; /* A4 width */
+    height: 297mm; /* A4 height */
+    margin: 0 !important;
+    padding: 0 !important;
+    overflow: visible !important;
+    display: block !important;
+  }
+
+  /* Hide all interactive screen elements */
+  .sidebar,
+  header,
+  .glowing-bg,
+  .btn,
+  .modal-header .btn-circle,
+  .theme-toggle-btn,
+  .no-print,
+  .alert-message,
+  .sig-canvas-container + .flex-row,
+  .catalog-grid,
+  .panel-header,
+  .content-body > *:not(.print-active-section) {
+    display: none !important;
+  }
+
+  /* Adjust main content layout */
+  .main-wrapper {
+    margin-left: 0 !important;
+    padding: 0 !important;
+    width: 100% !important;
+    min-height: auto !important;
+    display: block !important;
+  }
+
+  .content-body {
+    padding: 0 !important;
+    margin: 0 !important;
+    overflow: visible !important;
+  }
+
+  /* Print container setups */
+  .print-active-section {
+    display: block !important;
+    width: 100% !important;
+    box-shadow: none !important;
+    border: none !important;
+    margin: 0 !important;
+    padding: 10mm 15mm !important; /* Proper margins on paper */
+    background: transparent !important;
+  }
+
+  /* Standard Medical Report Printing Styles */
+  .report-preview-box {
+    box-shadow: none !important;
+    border: none !important;
+    padding: 0 !important;
+    max-width: 100% !important;
+    width: 100% !important;
+    background: #ffffff !important;
+    color: #000000 !important;
+  }
+
+  .report-header-layout {
+    border-bottom: 3px double #000000 !important;
+    padding-bottom: 15px !important;
+    margin-bottom: 15px !important;
+  }
+
+  .report-lab-info h2 {
+    color: #000000 !important;
+    font-size: 24pt !important;
+  }
+
+  .report-lab-info p {
+    color: #333333 !important;
+    font-size: 10pt !important;
+  }
+
+  .report-patient-summary {
+    background: #f5f5f5 !important;
+    border: 1px solid #cccccc !important;
+    color: #000000 !important;
+    font-size: 10pt !important;
+    padding: 10px !important;
+    display: grid !important;
+    grid-template-columns: 1fr 1fr !important;
+  }
+
+  .report-table {
+    width: 100% !important;
+    margin-bottom: 25px !important;
+  }
+
+  .report-table th {
+    background: #333333 !important;
+    color: #ffffff !important;
+    font-size: 10pt !important;
+    padding: 6px 10px !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .report-table td {
+    border-bottom: 1px solid #cccccc !important;
+    font-size: 10pt !important;
+    padding: 6px 10px !important;
+  }
+
+  .report-table tr.out-of-bounds {
+    background: #f9f9f9 !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .report-table tr.out-of-bounds td.val-col {
+    color: #000000 !important;
+    font-weight: bold !important;
+    text-decoration: underline !important;
+  }
+
+  .report-footer-layout {
+    border-top: 1px solid #cccccc !important;
+    margin-top: 30px !important;
+    padding-top: 15px !important;
+    page-break-inside: avoid !important;
+  }
+
+  .report-qr-code {
+    border: 1px solid #bbbbbb !important;
+    background: #ffffff !important;
+    width: 90px !important;
+    height: 90px !important;
+  }
+
+  .report-signature img {
+    max-height: 50px !important;
+  }
+
+  .report-signature div.line {
+    border-top: 1px solid #000000 !important;
+    color: #000000 !important;
+  }
+
+  /* Printable Invoices / Bills Layout */
+  .bill-print-container {
+    padding: 0 !important;
+    background: #ffffff !important;
+    color: #000000 !important;
+    width: 100% !important;
+  }
+
+  .bill-title {
+    font-size: 18pt !important;
+    font-weight: bold !important;
+    text-align: center !important;
+    margin-bottom: 20px !important;
+    text-transform: uppercase !important;
+  }
+
+  /* Page Break controls */
+  .page-break {
+    page-break-before: always !important;
+  }
+}

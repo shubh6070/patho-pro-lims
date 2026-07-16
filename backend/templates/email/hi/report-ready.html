@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>जांच रिपोर्ट तैयार है</title>
+  <style>
+    body { font-family: Arial, sans-serif; background-color: #f4f6f9; margin: 0; padding: 0; color: #333; }
+    .container { max-width: 600px; margin: 40px auto; background-color: #ffffff; padding: 30px; border-radius: 8px; border: 1px solid #e1e4e8; box-shadow: 0 4px 12px rgba(0,0,0,0.05); }
+    .header { text-align: center; border-bottom: 2px solid #3498db; padding-bottom: 20px; margin-bottom: 30px; }
+    .header h2 { margin: 0; color: #3498db; font-size: 24px; }
+    .content { line-height: 1.6; font-size: 16px; }
+    .footer { margin-top: 40px; text-align: center; font-size: 12px; color: #777; border-top: 1px solid #eaeaea; padding-top: 20px; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h2>जांच रिपोर्ट (Report) तैयार है</h2>
+    </div>
+    <div class="content">
+      <p>नमस्ते {{UserName}},</p>
+      <p>आपको सूचित किया जाता है कि <strong>{{LabName}}</strong> से आपकी जांच रिपोर्ट (Diagnostic Report) अब तैयार है और डाउनलोड के लिए उपलब्ध है।</p>
+      <p>मरीज का नाम: <strong>{{PatientName}}</strong><br>
+      रिपोर्ट आईडी: <strong>{{ReportId}}</strong><br>
+      दिनांक: <strong>{{ReportDate}}</strong></p>
+      <p>आप पेशेंट पोर्टल पर लॉग इन करके या क्यूआर (QR) कोड को स्कैन करके अपनी डिजिटल रिपोर्ट देख और डाउनलोड कर सकते हैं।</p>
+    </div>
+    <div class="footer">
+      <p>&copy; {{CurrentYear}} {{LabName}}. सर्वाधिकार सुरक्षित।</p>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>तुमची पावती (Invoice)</title>
+  <style>
+    body { font-family: Arial, sans-serif; background-color: #f4f6f9; margin: 0; padding: 0; color: #333; }
+    .container { max-width: 600px; margin: 40px auto; background-color: #ffffff; padding: 30px; border-radius: 8px; border: 1px solid #e1e4e8; box-shadow: 0 4px 12px rgba(0,0,0,0.05); }
+    .header { text-align: center; border-bottom: 2px solid #3498db; padding-bottom: 20px; margin-bottom: 30px; }
+    .header h2 { margin: 0; color: #3498db; font-size: 24px; }
+    .content { line-height: 1.6; font-size: 16px; }
+    .footer { margin-top: 40px; text-align: center; font-size: 12px; color: #777; border-top: 1px solid #eaeaea; padding-top: 20px; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h2>पावती (Invoice Receipt)</h2>
+    </div>
+    <div class="content">
+      <p>नमस्कार {{UserName}},</p>
+      <p>कृपया <strong>{{LabName}}</strong> कडून आपले देयक/पावती (Invoice Receipt) जोडलेली आहे, ती तपासावी.</p>
+      <p>इनव्हॉईस क्रमांक: <strong>{{InvoiceNo}}</strong><br>
+      एकूण रक्कम: <strong>{{Amount}}</strong><br>
+      दिनांक: <strong>{{InvoiceDate}}</strong></p>
+      <p>या पावतीबाबत काही शंका असल्यास, कृपया आमच्याशी थेट संपर्क साधा.</p>
+    </div>
+    <div class="footer">
+      <p>&copy; {{CurrentYear}} {{LabName}}. सर्व हक्क राखीव.</p>
+    </div>
+  </div>
+</body>
+</html>

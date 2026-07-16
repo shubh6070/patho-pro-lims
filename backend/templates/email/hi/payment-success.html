@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>भुगतान सफल रहा</title>
+  <style>
+    body { font-family: Arial, sans-serif; background-color: #f4f6f9; margin: 0; padding: 0; color: #333; }
+    .container { max-width: 600px; margin: 40px auto; background-color: #ffffff; padding: 30px; border-radius: 8px; border: 1px solid #e1e4e8; box-shadow: 0 4px 12px rgba(0,0,0,0.05); }
+    .header { text-align: center; border-bottom: 2px solid #2ecc71; padding-bottom: 20px; margin-bottom: 30px; }
+    .header h2 { margin: 0; color: #2ecc71; font-size: 24px; }
+    .content { line-height: 1.6; font-size: 16px; }
+    .footer { margin-top: 40px; text-align: center; font-size: 12px; color: #777; border-top: 1px solid #eaeaea; padding-top: 20px; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h2>भुगतान सफलतापूर्वक प्राप्त हुआ</h2>
+    </div>
+    <div class="content">
+      <p>नमस्ते {{UserName}},</p>
+      <p>आपके भुगतान के लिए धन्यवाद! हमने <strong>{{LabName}}</strong> के लिए आपका लेनदेन (Transaction) सफलतापूर्वक संसाधित कर लिया है।</p>
+      <p>भुगतान की गई राशि: <strong>{{Amount}}</strong><br>
+      लेनदेन आईडी: <strong>{{TransactionId}}</strong><br>
+      दिनांक: <strong>{{PaymentDate}}</strong></p>
+      <p>आपके चालान की एक प्रति आपके बिलिंग डैशबोर्ड में उपलब्ध है।</p>
+    </div>
+    <div class="footer">
+      <p>&copy; {{CurrentYear}} {{LabName}}. सर्वाधिकार सुरक्षित।</p>
+    </div>
+  </div>
+</body>
+</html>
